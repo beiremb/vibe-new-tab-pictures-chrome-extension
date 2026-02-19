@@ -1,0 +1,19 @@
+/* Full-bleed wallpaper new tab */
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+
+  /* Background image settings */
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+
+  /* Fallback background while image loads */
+  background-color: #111;
+}
